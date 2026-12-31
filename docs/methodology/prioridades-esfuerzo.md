@@ -11,7 +11,7 @@ Esta página explica el significado de las etiquetas de prioridad y el esquema d
 ### Reglas de uso
 
 - Mantener muy pocos P0 simultáneos; si aparecen muchos, redefinir alcance.
-- Revisar prioridades al inicio de cada iteración (backlog grooming rápido <= 10 minutos).
+- Revisar prioridades al inicio de cada iteración (backlog grooming rápido &lt;= 10 minutos).
 - Si una Task P1 o P2 se vuelve bloqueante, elevar su prioridad justificándolo en un comentario.
 
 ## Esfuerzo (`effort:XS|S|M|L`)
